@@ -1,19 +1,19 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://cli.givery-platform.io/releases/0.8.0/gpctl_0.8.0_windows_amd64.zip",
+            "url": "https://cli.givery-platform.io/releases/0.9.0/gpctl_0.9.0_windows_amd64.zip",
             "bin": [
                 "gpctl.exe"
             ],
-            "hash": "027f7f8ac162b7bce3fa2d456c1d35f0d72d4099b956b87f599ef2e05b02e997"
+            "hash": "38b8c06a7509b2085dcda37e3999268723f5ba89828fc9c48e42a2cf3b8b369f"
         },
         "arm64": {
-            "url": "https://cli.givery-platform.io/releases/0.8.0/gpctl_0.8.0_windows_arm64.zip",
+            "url": "https://cli.givery-platform.io/releases/0.9.0/gpctl_0.9.0_windows_arm64.zip",
             "bin": [
                 "gpctl.exe"
             ],
-            "hash": "df2d7db49d9541cb6b9a787ab349d1ab3440184c37fd7c1decb59abd8b791b15"
+            "hash": "40b6c2869ce35bb000ad9e7624ca594e7141dfdc1040abad2eee83cb54d0d8f6"
         }
     },
     "homepage": "https://cli.givery-platform.io",
